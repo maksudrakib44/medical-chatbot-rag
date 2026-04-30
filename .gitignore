@@ -1,0 +1,49 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Environment variables (contains API keys!)
+.env
+.env.local
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Project specific - DON'T upload these!
+chroma_db/
+logs/
+*.log
+data/*.pdf
+data/*.txt
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local development
+server.py
+run_server.bat
+start_server.ps1
+test_*.py
+chat_interface.html
+
+# Model files (too large)
+*.bin
+*.pt
+*.pth
